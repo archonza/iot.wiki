@@ -2,7 +2,7 @@
 
 2. Tools:
 
-   [* Version and location.](ToolVersionAndLocation)
+   [* Names, versions and locations.](ToolVersionAndLocation)
 
    [* Installation.](ToolInstallation)
 
