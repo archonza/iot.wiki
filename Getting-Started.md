@@ -7,6 +7,6 @@
 * [Test](ToolTest)
 
 ### Iot build procedure:
-* [Configure firmware to build applications](BuildProcedureUpdateFirmwareBuildFiles)<br/>
+* [[Configure firmware to build applications|Configure Firmware Repository]]<br/>
 * [Building iot](BuildProcedureBuildingIot)<br/>
 * [Loading hw](BuildProcedureLoadingHw)
