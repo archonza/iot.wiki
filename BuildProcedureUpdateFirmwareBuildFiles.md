@@ -6,18 +6,18 @@ In /user/import.mk replace the following:
 
 With:
 
-`ifdef APP`
-`USRSRC := ../../../iot/app/$(APP)`
+`ifdef APP`<br/>
+`USRSRC := ../../../iot/app/$(APP)`<br/>
 `endif`
 
 And:
 
-`ifdef TEST`
-`USRSRC := tests/$(TEST)`
+`ifdef TEST`<br/>
+`USRSRC := tests/$(TEST)`<br/>
 `endif`
 
 With:
 
-`ifdef TEST`
-`USRSRC := ../../../iot/test/$(APP)`
+`ifdef TEST`<br/>
+`USRSRC := ../../../iot/test/$(APP)`<br/>
 `endif`
