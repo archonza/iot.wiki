@@ -1,4 +1,4 @@
-[1. Repositories to download.](DownloadRepositories)
+1. Repositories to download.
 
 2. Tools:
 
@@ -12,8 +12,8 @@
 
 3. iot build procedure:
 
-   * Updating firmware repository to include iot.
+   [* Updating firmware repository to include iot.](BuildProcedureUpdateFirmwareBuildFiles)
 
-   * Building iot.
+   [* Building iot.](BuildProcedureBuildingIot)
 
-   * Loading hw.
+   [* Loading hw.](BuildProcedureLoadingHw)
