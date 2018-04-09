@@ -1,6 +1,7 @@
 [1. Repositories to download.](DownloadRepositories)
 
 2. Tools:
+
    [* Version and location.](ToolVersionAndLocation)
 
    [* Installation.](ToolInstallation)
