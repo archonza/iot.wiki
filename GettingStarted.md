@@ -1,4 +1,4 @@
-1. Repositories to download.
+1. Repositories to download:
 
 2. Tools:
 
