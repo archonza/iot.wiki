@@ -8,6 +8,6 @@
 
 ### Iot build procedure:
 * [[Configure firmware to build applications|Configure Firmware Repository]]<br/>
-* [[Creating bash script to build application|Create Bash Script]]<bt/>
-* [Building iot](BuildProcedureBuildingIot)<br/>
-* [Loading hw](BuildProcedureLoadingHw)
+* [[Creating bash script to build application|Create Bash Script]]<br/>
+* [[Building an application|Build App]]<br/>
+* [[Loading hardware|Load Hw]]
